@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="483SS0Eo90CXrU9ec666_Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="443, 322, 256, 44" DesignTimeScaleFactor="2" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='supplier_order_form' tag='FORM' /&gt;&lt;webctrl id='order_qty' tag='INPUT' /&gt;" Guid="0cdd12ee-a55d-4946-bc54-95a81678ce61" ScopeSelectorArgument="&lt;html app='Safari' title='PortOps Procurement Control' url='http://127.0.0.1:5000/*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="0" />
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5391e352fa20fb60d22943d7aa4c220a.jpg" xmlns="">04VWXSW2Zt06DvCB53mKTZg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

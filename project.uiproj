@@ -1,0 +1,6 @@
+{
+  "Name": "Inventory_Bot",
+  "ProjectType": "Process",
+  "Description": "An automated inventory management bot  that checks updates, places and displays orders. ",
+  "MainFile": "Main.xaml"
+}

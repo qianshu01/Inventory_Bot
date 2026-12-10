@@ -1,0 +1,14 @@
+﻿{
+  "Name": "PortOps Procurement Portal Web",
+  "Description": "Supplier order form and execution log in the local PortOps portal, captured through Safari extension",
+  "Type": "Screen",
+  "Id": "ylDhSUukjU6MbP6k3kdDsA",
+  "Reference": "a7eFQpBNkEG3cx_Qu6vN0A/ylDhSUukjU6MbP6k3kdDsA",
+  "ParentRef": "a7eFQpBNkEG3cx_Qu6vN0A/CTe19uwNf06lLzCMG6ouxg",
+  "Created": "2026-12-09T00:26:58.388887Z",
+  "Updated": "2026-12-09T00:26:58.388887Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

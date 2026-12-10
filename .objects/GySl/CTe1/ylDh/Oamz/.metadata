@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Web Order Quantity Input",
+  "Description": "Numeric input for order quantity in the supplier order form",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "OamzIa_lcU2ztNMwNqnWdw",
+  "Reference": "a7eFQpBNkEG3cx_Qu6vN0A/OamzIa_lcU2ztNMwNqnWdw",
+  "ParentRef": "a7eFQpBNkEG3cx_Qu6vN0A/ylDhSUukjU6MbP6k3kdDsA",
+  "Created": "2026-12-09T00:27:55.940641Z",
+  "Updated": "2026-12-09T00:27:55.940641Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

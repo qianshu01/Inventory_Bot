@@ -1,0 +1,9 @@
+part_id,part_name,category,current_stock,safety_stock,avg_daily_usage,lead_time_days,unit_cost_sgd,stockout_penalty_sgd,max_order_qty,contract_days_left
+QC-101,Gantry Brake Pad Set,Quay Crane,8,15,2.5,5,420,1800,30,45
+QC-104,Hoist Wire Rope 32mm,Quay Crane,3,6,0.8,10,2100,5500,10,12
+AGV-202,LiDAR Navigation Sensor,AGV Fleet,4,8,1.2,7,1450,3200,15,90
+AGV-209,Drive Wheel Assembly,AGV Fleet,12,10,1.5,4,680,1500,20,18
+RTG-305,Hydraulic Spreader Valve,Yard Crane,2,7,1.4,6,890,2600,15,8
+RTG-311,Diesel Engine Fuel Injector,Yard Crane,18,12,1.0,3,310,900,25,120
+PM-401,Prime Mover Air Compressor,Terminal Truck,5,9,1.8,5,540,1400,20,25
+PM-408,Fifth Wheel Locking Jaw,Terminal Truck,14,14,1.1,4,390,1100,20,60

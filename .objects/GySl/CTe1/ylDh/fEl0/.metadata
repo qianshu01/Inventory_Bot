@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Web Part ID Input",
+  "Description": "Text input for the spare part identifier in the supplier order form",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "fEl08RzE2UmZcBPeGSUkeQ",
+  "Reference": "a7eFQpBNkEG3cx_Qu6vN0A/fEl08RzE2UmZcBPeGSUkeQ",
+  "ParentRef": "a7eFQpBNkEG3cx_Qu6vN0A/ylDhSUukjU6MbP6k3kdDsA",
+  "Created": "2026-12-09T00:27:55.933145Z",
+  "Updated": "2026-12-09T00:27:55.933145Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

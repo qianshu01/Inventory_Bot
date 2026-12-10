@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.mov
+.DS_Store
+.local/
+.settings/
+.tmh/
+orders_log.json
+recommended_orders.csv

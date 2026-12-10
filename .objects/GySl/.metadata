@@ -1,0 +1,13 @@
+﻿{
+  "Name": "PortOps Procurement Portal Web",
+  "Description": "Local PortOps procurement web portal automated through the Safari browser extension",
+  "Type": "App",
+  "Id": "GySlh-uqMUmTrYcBrk-1DQ",
+  "Reference": "a7eFQpBNkEG3cx_Qu6vN0A/GySlh-uqMUmTrYcBrk-1DQ",
+  "Created": "2026-12-09T00:26:49.97694Z",
+  "Updated": "2026-12-09T00:26:49.97694Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

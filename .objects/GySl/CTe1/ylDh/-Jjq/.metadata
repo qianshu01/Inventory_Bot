@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Web Priority Dropdown",
+  "Description": "Priority dropdown with STANDARD and URGENT options in the supplier order form",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "-JjqPaMMzkWzW4PKV4-WUw",
+  "Reference": "a7eFQpBNkEG3cx_Qu6vN0A/-JjqPaMMzkWzW4PKV4-WUw",
+  "ParentRef": "a7eFQpBNkEG3cx_Qu6vN0A/ylDhSUukjU6MbP6k3kdDsA",
+  "Created": "2026-12-09T00:27:55.94892Z",
+  "Updated": "2026-12-09T00:27:55.94892Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

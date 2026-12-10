@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Web Place Demo Order Button",
+  "Description": "Button that submits the supplier order form",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "yA2zcGYL8EOGjpqE07TNHg",
+  "Reference": "a7eFQpBNkEG3cx_Qu6vN0A/yA2zcGYL8EOGjpqE07TNHg",
+  "ParentRef": "a7eFQpBNkEG3cx_Qu6vN0A/ylDhSUukjU6MbP6k3kdDsA",
+  "Created": "2026-12-09T00:27:55.953148Z",
+  "Updated": "2026-12-09T00:27:55.953148Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
